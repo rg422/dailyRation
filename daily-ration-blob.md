@@ -1,6 +1,6 @@
 # Daily Ration Blob
 
-A dense, no-bake, somewhat shelf-stable dough, like a Clif bar. **One batch = one day = three 1-cup meals** (about 235 g and ~920 kcal each).
+A dense, no-bake, somewhat shelf-stable dough, like a Clif bar. **One batch = one day = three 1-cup meals** (about 235 g and ~920 kcal each). It costs about **$5.95 a day** in Southern California, including the multivitamin; see [price-analysis.md](price-analysis.md).
 
 ---
 
@@ -34,12 +34,33 @@ A dense, no-bake, somewhat shelf-stable dough, like a Clif bar. **One batch = on
 
 ## Method
 
-1. **Toast:** Spread the oats and sunflower seeds on a sheet pan and toast at 350 °F for about 10 min, until fragrant. Let cool.
-2. **Mix the dry powders:** Whisk the whey, milk powder, flax, cocoa and salt until there are no clumps. Stir in the oats and seeds, then the apricots and raisins.
-3. **Warm the binder:** Gently warm the peanut butter, honey and molasses until runny. Don't boil.
-4. **Combine:** Pour the binder over the dry mix and knead by hand into a stiff dough. If it won't hold together, add honey 1 tsp at a time. **Don't add water.**
-5. **Portion:** Weigh the dough and split it into 3 equal parts (~235 g each). Pack into 1-cup containers or roll as logs in wax paper.
-6. **Set:** Refrigerate about 1 hour, then store airtight.
+**Time:** about 20 min hands-on, 10 min toasting, plus cooling and 1 hour to set.
+
+**Equipment:**
+- A kitchen scale that reads in grams. Cup measures aren't accurate enough for the nutrition numbers to hold.
+- A sheet pan and a large mixing bowl.
+- A small saucepan, or a microwave-safe bowl.
+- A whisk and a sturdy spatula.
+- Three 1-cup airtight containers, or wax paper.
+
+**Steps:**
+
+1. **Weigh everything.** Put the bowl on the scale and tare it between ingredients. Chop the apricots to about raisin size. Lightly oiled kitchen scissors are the easiest way.
+2. **Toast the oats and seeds.** Heat the oven to 350 °F (175 °C). Spread the oats and sunflower seeds in one layer on the sheet pan. Toast for 8–12 min, stirring halfway, until they smell nutty and the edges turn light gold. Let them cool completely; still-warm oats make the whey clump.
+   - *Optional:* pulse half the cooled oats in a blender for a few seconds. The dough binds more easily and packs denser. This doesn't change the nutrition.
+3. **Mix the powders.** In the large bowl, whisk the whey, milk powder, flax, cocoa and salt until there are no lumps. Sift them if your milk powder is clumpy.
+4. **Add the solids.** Stir in the toasted oats and seeds, then the apricots and raisins. Toss until every piece of fruit is coated in powder and separated.
+5. **Warm the binder.** Put the peanut butter, honey and molasses in the small saucepan over low heat, or microwave them in 20-second bursts. Stir until smooth and pourable. **Don't let it boil:** molasses scorches, and very hot binder cooks the whey into gritty clumps. Let it cool for a minute so it's warm, not hot.
+6. **Combine and knead.** Pour the binder over the dry mix. Stir with the spatula until it's mostly coated, then knead by hand for 2–3 minutes until all the powder is absorbed. A squeezed handful should hold its shape.
+   - **Too crumbly:** knead in honey 1 tsp at a time. Each teaspoon adds about 20 kcal.
+   - **Too sticky:** knead in a spoonful of milk powder or oats.
+   - **Never add water.** Water is what would make it spoil.
+7. **Portion.** Weigh the whole dough and divide by 3; each portion should be about 234 g. Press each one firmly into a 1-cup container, or roll it into a log in wax paper.
+8. **Set and store.** Refrigerate for about 1 hour to firm up, then keep airtight (see Shelf life below).
+
+**Making a week at once:** multiply every amount by 7 (by weight) and use a stand mixer with the paddle attachment, or split it across two bowls. Keep 2–3 days' worth in the fridge and freeze the rest.
+
+**Eating it:** have one cup per meal with a large glass of water. Take the multivitamin with one of the meals.
 
 ---
 
@@ -68,7 +89,15 @@ These were calculated from standard USDA-style values per ingredient. Brands wil
 Protein, fiber, potassium, magnesium, calcium and iron. It also provides vitamin E (sunflower seeds), omega-3 ALA (flax) and most B vitamins, with B12 coming from the dairy.
 
 ### What it misses
-It has almost **no vitamin C** (~7 mg/day) and very little **vitamin K** (~10% of target). It's also short on **vitamin D** (~40% of target, and only if your milk powder is fortified, as most US brands are), **vitamin A** (~60%), **choline** (~70%) and **folate** (~80%). It has 71 g of **added sugar** a day from the honey and molasses, which is right at the 10%-of-calories guideline. See [nutrition-breakdown.md](nutrition-breakdown.md) for the full per-ingredient numbers. Take **one daily multivitamin** alongside it rather than mixing one into the dough, because vitamin C breaks down in storage.
+It has almost **no vitamin C** (~7 mg/day) and very little **vitamin K** (~10% of target). It's also short on **vitamin D** (~40% of target, and only if your milk powder is fortified, as most US brands are), **vitamin A** (~60%), **choline** (~70%) and **folate** (~80%). It has 71 g of **added sugar** a day from the honey and molasses, which is right at the 10%-of-calories guideline. Take **one daily multivitamin** alongside it rather than mixing one into the dough, because vitamin C breaks down in storage.
+
+### The multivitamin
+
+The baseline is **Nature Made Multi For Him**, one tablet a day with a meal. With it, everything reaches its target or close to it except **choline** (~60%; an egg or two a day covers it) and **vitamin K** (~75%). Nothing goes over a safety limit except manganese, which is a low concern (see Absorption). [nutrition-breakdown.md](nutrition-breakdown.md) shows the recipe, the multivitamin and the totals for every nutrient.
+
+- **It has no iron.** That's fine for men, but people who menstruate should pick a multivitamin with iron instead.
+- **It has 80 µg of vitamin K.** If you take a blood thinner such as warfarin, talk to your doctor first.
+- **Other multivitamins work too.** Look for vitamins C, D and K, folate and zinc, and change `MULTI` in `nutrition.py` to match its label.
 
 ### Absorption (what your body actually gets)
 
@@ -78,10 +107,11 @@ The table above shows what's *in* the food, not what you absorb. Protein and fat
 - **Zinc is the main concern:** A batch has about 17 mg on paper, above the 8–11 mg RDA. But the phytate-to-zinc ratio is around 25, and WHO rates anything above 15 as low bioavailability, absorbing only about 15%.
 - **Iron:** All the iron here is the plant ("non-heme") kind, which is poorly absorbed even at the best of times. This recipe also stacks the inhibitors: phytate, cocoa polyphenols and ~570 mg of calcium per meal, with no vitamin C in the dough to offset them. The 25 mg/day is probably worth a lot less than it looks. This matters most for people who menstruate (RDA 18 mg).
 - **Magnesium is fine:** A batch has about 950 mg/day, mostly from oats, peanut butter, sunflower seeds, flax, molasses and cocoa. The RDA is 310–420 mg. Phytate and fiber reduce magnesium absorption less than they reduce zinc or iron absorption, so even with some losses you should still get enough. Too much isn't a worry either: the 350 mg upper limit applies only to *supplements*, and your kidneys clear any extra from food. The exception is kidney disease, so check with a doctor first if that applies. Don't add a separate magnesium supplement on top of this; that's the kind that causes diarrhea.
+- **Manganese is over the limit on paper, but it's a low concern:** The recipe has about 10 mg a day (more than half from the oats), and the multivitamin adds 4 mg. That's 14 mg, above the 11 mg upper limit. The body absorbs only a few percent of the manganese in food, phytate reduces that further, and diets heavy in oats and whole grains regularly reach this level. It's worth knowing about, but not worth changing the recipe over.
 - **It affects other foods too:** Phytate and calcium act on whatever is in your gut at the same time. Eating a blob alongside other food also cuts the iron and zinc you'd get from *that* food.
 
 **What to do about it:**
-- Take the multivitamin **with a meal**, not on its own. Its vitamin C counters much of the iron blocking. Pick one that includes zinc and iron.
+- Take the multivitamin **with a meal**, not on its own. Its vitamin C counters much of the iron blocking. It should include zinc. It should also include iron if you menstruate.
 - Or eat a vitamin C source with meals (an orange, kiwi or bell pepper).
 - Keep tea and coffee at least an hour away from meals, because they add more iron-blocking polyphenols.
 - If you live on this for months, get bloodwork (ferritin, zinc) after 2–3 months.
