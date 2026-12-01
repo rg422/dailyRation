@@ -68,7 +68,7 @@ These were calculated from standard USDA-style values per ingredient. Brands wil
 Protein, fiber, potassium, magnesium, calcium and iron. It also provides vitamin E (sunflower seeds), omega-3 ALA (flax) and most B vitamins, with B12 coming from the dairy.
 
 ### What it misses
-It has almost **no vitamin C or vitamin D** and is low in **vitamin K and choline**. Take **one daily multivitamin** alongside it rather than mixing one into the dough, because vitamin C breaks down in storage.
+It has almost **no vitamin C** (~7 mg/day) and very little **vitamin K** (~10% of target). It's also short on **vitamin D** (~40% of target, and only if your milk powder is fortified, as most US brands are), **vitamin A** (~60%), **choline** (~70%) and **folate** (~80%). It has 71 g of **added sugar** a day from the honey and molasses, which is right at the 10%-of-calories guideline. See [nutrition-breakdown.md](nutrition-breakdown.md) for the full per-ingredient numbers. Take **one daily multivitamin** alongside it rather than mixing one into the dough, because vitamin C breaks down in storage.
 
 ### Absorption (what your body actually gets)
 
