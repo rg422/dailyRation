@@ -70,6 +70,21 @@ Protein, fiber, potassium, magnesium, calcium and iron. It also provides vitamin
 ### What it misses
 It has almost **no vitamin C or vitamin D** and is low in **vitamin K and choline**. Take **one daily multivitamin** alongside it rather than mixing one into the dough, because vitamin C breaks down in storage.
 
+### Absorption (what your body actually gets)
+
+The table above shows what's *in* the food, not what you absorb. Protein and fat-soluble vitamins are fine: whey and milk protein are among the best-absorbed proteins, and every meal has plenty of fat for absorbing vitamins A, D, E and K. **Minerals are the weak spot.** The figures below are rough estimates.
+
+- **Phytate:** Oats, sunflower seeds, flax, peanut butter and cocoa are all high in phytic acid, which binds iron and zinc (and, to a lesser degree, calcium and magnesium) in the gut. A batch has roughly 4–5 g of phytate. A typical mixed diet has about 1 g. Toasting doesn't remove it. Soaking or sprouting would, but that means adding water.
+- **Zinc is the main concern:** A batch has about 17 mg on paper, above the 8–11 mg RDA. But the phytate-to-zinc ratio is around 25, and WHO rates anything above 15 as low bioavailability, absorbing only about 15%.
+- **Iron:** All the iron here is the plant ("non-heme") kind, which is poorly absorbed even at the best of times. This recipe also stacks the inhibitors: phytate, cocoa polyphenols and ~570 mg of calcium per meal, with no vitamin C in the dough to offset them. The 25 mg/day is probably worth a lot less than it looks. This matters most for people who menstruate (RDA 18 mg).
+- **It affects other foods too:** Phytate and calcium act on whatever is in your gut at the same time. Eating a blob alongside other food also cuts the iron and zinc you'd get from *that* food.
+
+**What to do about it:**
+- Take the multivitamin **with a meal**, not on its own. Its vitamin C counters much of the iron blocking. Pick one that includes zinc and iron.
+- Or eat a vitamin C source with meals (an orange, kiwi or bell pepper).
+- Keep tea and coffee at least an hour away from meals, because they add more iron-blocking polyphenols.
+- If you live on this for months, get bloodwork (ferritin, zinc) after 2–3 months.
+
 ---
 
 ## Shelf life
@@ -95,4 +110,4 @@ Store it airtight. An oxygen absorber stretches the life further. Making a week 
   - Almond butter / dried cherry
   - Tahini / date
 - **Dairy-light:** Swap the whey for pea protein, and get the calcium back another way.
-- **Fully formulated alternative:** Huel and Soylent make tested 100% complete powders. This recipe is the whole-food, chewable DIY version.
+- **Fully formulated alternative:** Huel and Soylent make tested, nutritionally complete powders. Huel is built on many of the same ingredients (oats, flax), so it has the same absorption issues. It handles them by adding vitamins and minerals at or above the RDA. This recipe is the whole-food, chewable DIY version and relies on the multivitamin to do that job. If you'd rather not track any of this, the commercial products are the safer choice.
