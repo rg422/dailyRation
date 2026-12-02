@@ -43,7 +43,7 @@ The blob costs roughly half to a third as much as Huel for the same calories. In
 
 ## Where to buy (Southern California)
 
-**Plan: one Costco run plus one Walmart order covers everything.**
+**Plan: one Costco run plus one Walmart order covers everything.** To take to the store, use the [shopping list](shopping-list.md), which has Go / No-go prices and label checks for each item.
 
 ### 1. Costco: 6 ingredients, about 70% of the cost
 Oats, whey, peanut butter, dried apricots, raisins and honey. These are the bulky, expensive items, and Costco's sizes match how fast you'll use them.

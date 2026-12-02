@@ -13,6 +13,7 @@ The release page has the ingredients, step-by-step instructions, nutrition with 
 | [daily-ration-blob.md](daily-ration-blob.md) | The full recipe: ingredients, method, the multivitamin, absorption notes, shelf life and caveats |
 | [nutrition-breakdown.md](nutrition-breakdown.md) | Per-ingredient macros and minerals, plus recipe + multivitamin totals against adult targets and upper limits |
 | [price-analysis.md](price-analysis.md) | Cost per batch at Southern California prices, a comparison with Huel, and where to buy each ingredient |
+| [shopping-list.md](shopping-list.md) | What to buy and how much, Go / No-go prices for each item, and what to check on the label |
 | [nutrition.py](nutrition.py) | The calculator that generates the nutrition breakdown |
 
 ## Changing the recipe
