@@ -132,10 +132,48 @@ Store it airtight. An oxygen absorber stretches the life further. Making a week 
 
 ---
 
+## Risks of living on it for a month
+
+For a healthy adult, a month on this is **low risk**, as long as you take the multivitamin. A month is too short to run low on most nutrients, because the body keeps months of reserves. The problems you're most likely to hit are practical ones: your gut, your weight, your teeth and getting bored of it. The serious risks apply only to people with certain health conditions or medications.
+
+### Likely in the first week or two
+- **Gas, bloating or constipation.** 46 g of fiber a day is about double what most people eat. Work up to the full amount over the first week, starting with one cup of blob and normal food for the rest. Drink plenty of water, because the blob is dry.
+- **Lactose.** The milk powder has about 30 g of lactose a day, roughly two and a half glasses of milk. If milk bothers you, this will too. Swap in whey isolate and cut back the milk powder.
+- **Weight change.** The recipe is fixed at about 2,760 kcal a day. That's above what most smaller or sedentary people burn, so you could gain a pound or two a week. A very active person might lose weight instead. Weigh yourself weekly and change the portion size to match.
+- **Boredom.** This is the most common reason people quit a single-food diet. When you get sick of a food, you tend to eat less of it without noticing, or end up bingeing on something else. Rotating flavors helps (see Caveats).
+
+### Possible, and worth watching for
+- **Teeth.** Sticky dried fruit and honey three times a day feeds cavities. Brush or rinse after meals.
+- **Forgetting the multivitamin.** Without it, you'd get about 7 mg of vitamin C a day. Signs of scurvy, like bleeding gums and easy bruising, can start after a month or two at that level. The tablet is what fills that gap.
+- **Choline is about 60% of the target.** In studies, people on very-low-choline diets developed liver strain within weeks. At this level, the risk is low. An egg or two a day covers it.
+- **Iron, if you menstruate.** The recipe's iron is poorly absorbed, and the multivitamin has none. Someone who already has low iron could get more tired over the month.
+- **Low sodium (about 1.5 g a day).** That's fine normally. If you sweat heavily from exercise or heat, add salt.
+- **Heavy metals.** Cocoa and sunflower seeds can carry small amounts of cadmium and lead. Over a month this is minor. If you keep eating it long term, pick brands that have been tested.
+- **What's missing.** There are no vegetables, no omega-3 DHA or EPA (flax provides only the plant form, ALA), and vitamin K reaches only about 75% of the target. None of these is a problem within a month.
+
+### Who shouldn't do this without a doctor
+- **Kidney disease, or taking ACE inhibitors, ARBs or potassium-sparing diuretics.** That's a group of blood-pressure and heart drugs. The blob has about 5.7 g of potassium and 1 g of magnesium a day, which kidneys that work poorly can't clear safely.
+- **Diabetes.** Each cup has about 118 g of carbohydrate.
+- **Taking warfarin.** The multivitamin's vitamin K affects warfarin's dosing.
+- **Taking thyroid medicine (levothyroxine) or certain antibiotics** (tetracyclines, fluoroquinolones). The blob's calcium, iron and fiber block their absorption, so take them a few hours away from meals.
+- **Allergic to peanuts, dairy or sunflower seeds.**
+- **Pregnant.**
+- **A history of eating disorders or kidney stones.** Eating one fixed food is risky after an eating disorder. For kidney stones, the cocoa, nuts and high protein are a concern.
+
+### What makes a month safer
+1. Ease in over the first week.
+2. Take the multivitamin with a meal every day.
+3. If you can, add an egg and a piece of fruit or vegetable each day. That covers the choline and vitamin C gaps and adds variety at almost no cost.
+4. Weigh yourself weekly and drink water with every cup.
+5. **Stop and see a doctor if you get:** stomach problems that last more than a week, bleeding gums, unusual bruising, dizziness or unusual tiredness.
+6. **If you plan to go past a month,** get bloodwork (ferritin, zinc and a basic metabolic panel) around the two-to-three-month mark.
+
+This is general information, not medical advice. If any of the conditions above apply to you, check with your doctor before starting.
+
+---
+
 ## Caveats
 
-- **Fiber:** 46 g/day is a lot if you're not used to it. Work up to it over 1–2 weeks.
-- **Water:** It's a dry food, so drink plenty of water separately.
 - **Boredom:** People who live on one food tend to quit because it gets boring, not because of nutrition. Rotate flavors:
   - Peanut butter / cocoa (base recipe)
   - Almond butter / dried cherry

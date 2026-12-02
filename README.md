@@ -10,7 +10,7 @@ The release page has the ingredients, step-by-step instructions, nutrition with 
 
 | File | What it is |
 |---|---|
-| [daily-ration-blob.md](daily-ration-blob.md) | The full recipe: ingredients, method, the multivitamin, absorption notes, shelf life and caveats |
+| [daily-ration-blob.md](daily-ration-blob.md) | The full recipe: ingredients, method, the multivitamin, absorption notes, shelf life, risks of living on it for a month, and caveats |
 | [nutrition-breakdown.md](nutrition-breakdown.md) | Per-ingredient macros and minerals, plus recipe + multivitamin totals against adult targets and upper limits |
 | [price-analysis.md](price-analysis.md) | Cost per batch at Southern California prices, a comparison with Huel, and where to buy each ingredient |
 | [shopping-list.md](shopping-list.md) | What to buy and how much, Go / No-go prices for each item, and what to check on the label |
